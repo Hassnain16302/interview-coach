@@ -1,0 +1,4 @@
+# Local Interview Coach - full install (core + voice).
+# run.bat installs these in two stages; you can also install this file directly.
+-r requirements-core.txt
+-r requirements-voice.txt

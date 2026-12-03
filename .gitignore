@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Personal data & local state (never publish)
+data/coach.db
+data/audio/
+data/imported_questions.json
+data/server-errors.log
+.env
+logs/
+setup-log.txt
+health-tmp.txt
+pip-install*.log
+tmp_audio/
+
+# Downloaded model weights (users get their own via the guided setup)
+models/
+
+# OS noise
+Thumbs.db
+.DS_Store

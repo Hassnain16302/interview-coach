@@ -1,0 +1,499 @@
+{
+  "version": 1,
+  "updated": "2026-12-01",
+  "packs": [
+    {
+      "pack_id": "core-behavioral",
+      "name": "Core Behavioral",
+      "description": "Common behavioral questions asked across roles and industries. Practice question bank — not a claim about any specific employer's process.",
+      "role_domains": ["general"],
+      "questions": [
+        {
+          "id": "beh-teamwork",
+          "competency": "teamwork",
+          "difficulty": "easy",
+          "question_text": "Tell me about a time you worked effectively in a team. What was your role, and how did the team succeed?",
+          "question_type": "behavioral",
+          "expected_key_points": ["Concrete situation and team context", "Clear personal role or contribution", "How collaboration happened (communication, coordination)", "A result or outcome, ideally measurable"],
+          "common_misconceptions": ["Only praising the team without describing personal contribution", "Vague story with no outcome"],
+          "follow_up": "What would you do differently if you faced the same situation again?",
+          "evaluation_rubric": "Score higher for a specific story with situation, personal actions, collaboration mechanics, and a result. STAR structure helps at intermediate+ level.",
+          "model_answer": "In my previous role our team of four had two weeks to deliver a client report after a scope change. I took ownership of the data section, set up a shared checklist so we could see blockers early, and offered to help a teammate who was behind on formatting. We communicated progress in a short daily stand-up and delivered the report a day early. The client accepted it without major revisions. [Example — replace with your own true experience.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "beh-conflict",
+          "competency": "conflict_resolution",
+          "difficulty": "intermediate",
+          "question_text": "Describe a disagreement you had with a colleague or classmate. How did you handle it, and what was the outcome?",
+          "question_type": "behavioral",
+          "expected_key_points": ["Specific conflict described without blaming", "Listening and understanding the other perspective", "Focus on shared goal or data rather than emotion", "Resolution and what was learned"],
+          "common_misconceptions": ["Claiming you never have conflicts", "Describing how you 'won' the argument", "Speaking disrespectfully about the other person"],
+          "follow_up": "How did the relationship with that person develop afterwards?",
+          "evaluation_rubric": "Reward maturity: listening first, evidence-based discussion, compromise or escalation done properly, and a constructive outcome. Penalize gossip, blame, or avoidance framed as success.",
+          "model_answer": "A teammate and I disagreed on whether to ship a feature with a temporary workaround or delay the release. I asked to walk through the trade-offs together: customer impact, risk, and effort. We listed the risks on a shared document and agreed to ship the workaround behind a flag, with a task to replace it the following sprint. The release went out on time and we completed the cleanup as planned. What I learned is that making the trade-off explicit early keeps the discussion about the work, not the people. [Example — replace with your own true experience.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "beh-failure",
+          "competency": "resilience",
+          "difficulty": "intermediate",
+          "question_text": "Tell me about a time you failed or made a significant mistake. How did you respond?",
+          "question_type": "behavioral",
+          "expected_key_points": ["A genuine mistake or failure (not a humble-brag)", "Immediate ownership and communication", "Concrete corrective action", "Lesson applied later"],
+          "common_misconceptions": ["Blaming circumstances or other people", "Choosing a fake failure that is really a strength", "No evidence the lesson was used"],
+          "follow_up": "How do you catch similar mistakes now?",
+          "evaluation_rubric": "Score highest for honesty, ownership, fast correction, and a demonstrated lesson. Penalize deflection and non-answers.",
+          "model_answer": "Early in my career I missed a dependency before a small launch, and the feature broke for part of the first day. I told my lead within minutes, rolled the change back, and messaged affected users with a clear timeline. After that I added a pre-launch checklist item for dependencies and peer-checked it for future releases. My last three launches had no similar issues. [Example — replace with your own true experience.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "beh-deadline",
+          "competency": "time_management",
+          "difficulty": "easy",
+          "question_text": "Describe a time you had to deliver under a tight deadline. How did you manage your work?",
+          "question_type": "behavioral",
+          "expected_key_points": ["Clear deadline and stakes", "Prioritization method (what was cut or deferred)", "Communication with stakeholders", "Delivery result"],
+          "common_misconceptions": ["Glorifying overwork or all-nighters as the strategy", "No prioritization — just 'worked hard'"],
+          "follow_up": "How did you decide what to cut?",
+          "evaluation_rubric": "Reward explicit prioritization, stakeholder communication, and realistic scoping. Effort alone is not a strategy.",
+          "model_answer": "We had three days to produce a summary analysis after a meeting was moved up. I listed all the requested pieces and split them into must-have and nice-to-have with my manager, then focused on the must-have analysis first and simplified the charts. I sent a brief status update on day two so there were no surprises. We delivered the core analysis on time and followed up with the extras a week later. [Example — replace with your own true experience.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "beh-initiative",
+          "competency": "ownership",
+          "difficulty": "intermediate",
+          "question_text": "Give an example of a time you took initiative beyond your assigned tasks.",
+          "question_type": "behavioral",
+          "expected_key_points": ["Problem noticed without being told", "Action taken concretely", "Buy-in or coordination where needed", "Impact of the initiative"],
+          "common_misconceptions": ["Describing routine duties as initiative", "Ignoring process or stakeholders entirely and framing it as boldness"],
+          "follow_up": "How did you decide it was worth doing?",
+          "evaluation_rubric": "Reward noticing a real gap, acting responsibly (not recklessly), and measurable impact.",
+          "model_answer": "I noticed our team kept re-answering the same questions from new joiners, so I compiled a short onboarding guide from existing documents and asked two colleagues to review it. After we started using it, repeated basic questions dropped noticeably and new members got productive faster. It was not assigned to me, but it was clearly useful. [Example — replace with your own true experience.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "beh-learning",
+          "competency": "learning_agility",
+          "difficulty": "easy",
+          "question_text": "Tell me about something new you had to learn quickly. How did you approach it?",
+          "question_type": "behavioral",
+          "expected_key_points": ["What had to be learned and why", "Concrete learning method (practice, mentor, project)", "How learning was applied", "Outcome"],
+          "common_misconceptions": ["Vague claims like 'I am a fast learner' with no example"],
+          "follow_up": "How do you decide when you have learned enough to start?",
+          "evaluation_rubric": "Reward a concrete learning loop: goal, method, application, feedback. Generic claims score low regardless of fluency.",
+          "model_answer": "I once had to pick up a reporting tool I had never used within a week for a client deliverable. I followed the official tutorial, rebuilt one existing report from scratch as practice, and asked a colleague to review my first draft. The client report was delivered on schedule and matched the old format closely. I also kept my notes so the next project started faster. [Example — replace with your own true experience.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        }
+      ]
+    },
+    {
+      "pack_id": "core-situational",
+      "name": "Core Situational",
+      "description": "Hypothetical workplace scenarios testing judgment and professional behavior.",
+      "role_domains": ["general"],
+      "questions": [
+        {
+          "id": "sit-ambiguity",
+          "competency": "adaptability",
+          "difficulty": "intermediate",
+          "question_text": "Imagine you receive a task with unclear requirements and an approaching deadline. What would you do?",
+          "question_type": "situational",
+          "expected_key_points": ["Clarify the goal and minimum acceptable outcome", "Identify assumptions and state them", "Make progress on the unambiguous parts while clarifying", "Communicate status early"],
+          "common_misconceptions": ["Waiting passively for perfect requirements", "Guessing silently and hoping", "Escalating everything instead of acting"],
+          "follow_up": "What if nobody is available to clarify?",
+          "evaluation_rubric": "Reward balancing clarification with momentum: state assumptions, deliver a first version, confirm direction. Penalize both paralysis and blind guessing.",
+          "model_answer": "First I would clarify the goal: what decision does this work support, and what is the minimum needed by the deadline. While waiting for answers I would make progress on the parts that are unambiguous and write down my assumptions so they can be corrected quickly. I would share a short status update with the requester, showing what is done, what I assumed, and what still needs a decision. If no one is available, I would deliver the smallest useful version and flag exactly which assumptions could change the result. [Practice scenario — adapt to your context.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "sit-prioritization",
+          "competency": "time_management",
+          "difficulty": "intermediate",
+          "question_text": "You have three tasks due today and time for only two. How do you decide what to do first, and how do you handle the third?",
+          "question_type": "situational",
+          "expected_key_points": ["Impact/urgency-based prioritization", "Communication with owners of the work", "Negotiation or delegation for the third item", "No silent dropping of work"],
+          "common_misconceptions": ["Doing whichever is easiest first without reasoning", "Dropping the third task silently"],
+          "follow_up": "What if all three owners insist their task is top priority?",
+          "evaluation_rubric": "Reward explicit prioritization criteria, transparent communication, and a concrete plan for the deferred item.",
+          "model_answer": "I would rank the tasks by impact and hard deadlines: what causes real damage if late, and which are flexible. I would notify the owner of the deferred task immediately, propose a realistic time, and ask whether the priority order is correct if there is business context I lack. If all three owners push back, I would surface the conflict to my manager with the trade-off stated plainly and let them decide the order, then execute it. The key is that nothing is dropped silently. [Practice scenario — adapt to your context.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "sit-manager-disagree",
+          "competency": "judgment",
+          "difficulty": "advanced",
+          "question_text": "Your manager asks you to do something you believe is technically or ethically wrong. How would you handle it?",
+          "question_type": "situational",
+          "expected_key_points": ["Seek to understand the reasoning first", "Raise concerns privately with evidence and alternatives", "Escalate through proper channels if unresolved", "Refuse clearly if it is unethical, without being reckless"],
+          "common_misconceptions": ["Immediate public confrontation", "Silent compliance with private resentment", "Assuming bad intent without asking"],
+          "follow_up": "What if the issue is a technical shortcut rather than an ethical one?",
+          "evaluation_rubric": "Reward nuance: distinguish ethical lines from professional disagreements; evidence-based pushback; proper escalation; courage with professionalism.",
+          "model_answer": "I would first make sure I understand the request and the goal behind it — maybe there is context I am missing. If I still believe it is wrong, I would raise my concern privately with specific evidence and at least one alternative that meets the goal. For a technical shortcut, I would document the risk and propose a safer path or time-boxed exception. If it is genuinely unethical and the concern is dismissed, I would decline to do it and use the organization's escalation or compliance channel. I would keep the discussion factual and professional throughout. [Practice scenario — adapt to your context.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "sit-ethical-pressure",
+          "competency": "ethics",
+          "difficulty": "intermediate",
+          "question_text": "A colleague asks you to hide a small error in a report because it is unlikely anyone will notice. What would you do?",
+          "question_type": "situational",
+          "expected_key_points": ["Do not hide the error", "Assess and communicate the impact honestly", "Correct or disclose with a plan", "Preserve trust and data integrity"],
+          "common_misconceptions": ["Agreeing to hide it because it is small", "Overreacting publicly for a minor error"],
+          "follow_up": "What if fixing it would delay a client delivery?",
+          "evaluation_rubric": "Reward integrity with proportionality: disclose, correct, propose the cheapest fix, avoid humiliating the colleague.",
+          "model_answer": "I would not hide it — small hidden errors are how trust in reporting breaks down. I would quickly assess the impact, then suggest we correct it in the next revision or add a note if the report already went out, whichever is proportionate. I would offer to help fix it so the cost of doing the right thing stays low. If the error is material, we disclose it to the stakeholders right away with a correction plan. [Practice scenario — adapt to your context.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "sit-crisis",
+          "competency": "problem_solving",
+          "difficulty": "advanced",
+          "question_text": "A critical system or process fails right before an important deadline. Walk me through your first hour of response.",
+          "question_type": "situational",
+          "expected_key_points": ["Stabilize first: assess impact and contain", "Communicate status to stakeholders early and honestly", "Parallelize: workaround vs root cause", "Post-incident learning"],
+          "common_misconceptions": ["Jumping into root cause while the fire spreads", "No communication until everything is fixed", "Blaming individuals during the crisis"],
+          "follow_up": "How would you prevent the same failure next time?",
+          "evaluation_rubric": "Reward a structured response: impact assessment, containment, communication, parallel fix/analysis, and follow-up prevention. Penalize panic, blame, or silence.",
+          "model_answer": "In the first minutes I would confirm the impact and stop further damage — for example, roll back or switch to a fallback. I would tell the stakeholders what is affected, what I am doing, and the next update time, even if the diagnosis is incomplete. Then I would split the work: a workaround to hit the deadline safely, and a separate line of investigation into the root cause. After delivery I would write a short post-incident note with what failed, why, and the concrete prevention step we will add. [Practice scenario — adapt to your context.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        }
+      ]
+    },
+    {
+      "pack_id": "core-hr-fundamentals",
+      "name": "Fundamentals & HR",
+      "description": "Introductory and HR-style questions common in early interview rounds.",
+      "role_domains": ["general"],
+      "questions": [
+        {
+          "id": "hr-self-intro",
+          "competency": "communication",
+          "difficulty": "easy",
+          "question_text": "Walk me through your background and tell me about yourself.",
+          "question_type": "hr",
+          "expected_key_points": ["Concise structure: present, past, future", "Relevant highlights, not a full life story", "Connection to the target role", "Confident, natural delivery within ~1-2 minutes"],
+          "common_misconceptions": ["Reciting the entire CV chronologically", "Personal details unrelated to work", "Running past two minutes without focus"],
+          "follow_up": "Which part of that experience best prepared you for this role?",
+          "evaluation_rubric": "Reward a focused 1-2 minute narrative ending with why this role. Penalize rambling and irrelevant detail. Do not require native-like phrasing.",
+          "model_answer": "I am currently a [your current role], where I focus on [main responsibility]. Before that I [relevant past experience], where I built skills in [2-3 relevant skills] and [one concrete result]. What I am looking now is a role where I can [goal that matches the job], which is why this position stood out. [Example — replace with your own true experience.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "hr-strengths",
+          "competency": "self_awareness",
+          "difficulty": "easy",
+          "question_text": "What are your greatest strengths, and how have they helped your work or studies?",
+          "question_type": "hr",
+          "expected_key_points": ["2-3 strengths relevant to the target role", "Brief evidence for each", "Connection to job requirements"],
+          "common_misconceptions": ["Listing ten strengths with no evidence", "Strengths unrelated to the role"],
+          "follow_up": "Which of those strengths comes least naturally to you?",
+          "evaluation_rubric": "Reward relevance and evidence over quantity. A single well-evidenced strength beats a long list.",
+          "model_answer": "My strongest qualities are [strength 1] and [strength 2]. For example, in my last project [one sentence of concrete evidence for strength 1], which helped the team [result]. I also [evidence for strength 2]. These matter for this role because the job involves [requirement from the job]. [Example — replace with your own true experience.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "hr-weakness",
+          "competency": "self_awareness",
+          "difficulty": "intermediate",
+          "question_text": "What is one area you are actively working to improve?",
+          "question_type": "hr",
+          "expected_key_points": ["A real, bounded weakness (not a disguised strength)", "What you are doing about it, with evidence of progress", "Self-awareness without oversharing"],
+          "common_misconceptions": ["'I am a perfectionist' as a fake weakness", "A weakness fatal to the role with no action", "No improvement actions at all"],
+          "follow_up": "How do you measure whether you are improving?",
+          "evaluation_rubric": "Reward honesty plus an active improvement loop. Penalize clichés and non-answers. Do not penalize grammar heavily.",
+          "model_answer": "I used to spend too long polishing a first draft before sharing it, which slowed early feedback. I now set a personal timebox for first versions and share drafts earlier for review. It has been working: my recent deliverables got feedback sooner and needed less rework. It is still a work in progress, but the trend is good. [Example — replace with your own true experience.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "hr-why-role",
+          "competency": "motivation",
+          "difficulty": "easy",
+          "question_text": "Why do you want this role, and why are you interested in this kind of work?",
+          "question_type": "hr",
+          "expected_key_points": ["Specifics about the role or field, not generic praise", "Connection between personal goals/strengths and the work", "Reasonable motivation (not only salary or desperation)"],
+          "common_misconceptions": ["Generic flattery of the company with no substance", "Only mentioning compensation or location"],
+          "follow_up": "What concerns do you have about this role?",
+          "evaluation_rubric": "Reward specificity and fit. Penalize generic answers that could be said to any employer.",
+          "model_answer": "I want this role because the core work — [specific responsibility] — is exactly where I do my best work and want to grow. My experience in [relevant area] showed me I enjoy [specific aspect], and this position offers more of that plus [specific growth]. I also appreciate that the role involves [detail from the job description], which matches how I like to work. [Adapt to the real job posting.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "hr-your-questions",
+          "competency": "curiosity",
+          "difficulty": "easy",
+          "question_text": "What questions do you have for me about the role or the team?",
+          "question_type": "hr",
+          "expected_key_points": ["2-3 thoughtful, specific questions", "Questions about the work, team, success criteria, or challenges", "Listening and natural follow-up to the answers"],
+          "common_misconceptions": ["Saying 'no questions' in a real interview", "Asking only about salary, leave, or perks in the first round", "Reading questions without listening to answers"],
+          "follow_up": "",
+          "evaluation_rubric": "Reward curiosity with specific, role-relevant questions. Treat this as a question you ask the interviewer; a strong answer lists good questions and explains why you would ask them.",
+          "model_answer": "I would ask: what does success in this role look like in the first six months; what is the biggest challenge the team is facing right now; and how does the team typically work — for example, how decisions are made and how often people collaborate. I would also ask one question based on what was said earlier in the interview. [Adapt to the real interview.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        }
+      ]
+    },
+    {
+      "pack_id": "software-engineering",
+      "name": "Software Engineering",
+      "description": "Role-specific practice questions for software and IT roles. Practice question bank — not employer-specific.",
+      "role_domains": ["software engineering", "it", "web development"],
+      "questions": [
+        {
+          "id": "swe-explain-api",
+          "competency": "communication",
+          "difficulty": "easy",
+          "question_text": "Explain what an API is to someone without a technical background.",
+          "question_type": "technical",
+          "expected_key_points": ["Simple analogy (e.g., waiter, menu, contract)", "Clear purpose: systems talking to each other", "One everyday example", "No unexplained jargon"],
+          "common_misconceptions": ["Dumping jargon (REST, JSON, endpoints) without explanation", "Explaining implementation instead of concept"],
+          "follow_up": "Can you give an everyday example of an API being used?",
+          "evaluation_rubric": "Reward clarity and audience awareness over technical completeness. The answer must be understandable to a non-technical person.",
+          "model_answer": "An API is a defined way for one program to ask another program for something, like a restaurant menu: you can only order what is on the menu, and the kitchen handles the rest. When a weather app shows the forecast, it uses a service's API to ask for the data in an agreed format. The app does not need to know how the service works inside — just what it can request and what it will get back. [Practice question (curated).]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "swe-debugging",
+          "competency": "debugging",
+          "difficulty": "intermediate",
+          "question_text": "A user reports that a feature works on their colleague's machine but fails on theirs. How do you approach debugging this?",
+          "question_type": "technical",
+          "expected_key_points": ["Reproduce and gather specifics (error text, environment, steps)", "Compare environments systematically (versions, config, data, permissions)", "Narrow down with hypotheses and tests", "Fix, verify, and prevent (docs, checks)"],
+          "common_misconceptions": ["Guessing fixes without reproducing", "Blaming the user's machine immediately", "Stopping at the first plausible cause"],
+          "follow_up": "What if you cannot reproduce it at all?",
+          "evaluation_rubric": "Reward a systematic method: evidence gathering, differential comparison, hypothesis testing, and prevention. Penalize random trial-and-error.",
+          "model_answer": "First I gather specifics: exact error text, steps, OS and versions, and whether the colleague's setup truly matches. Then I compare the two environments systematically — software versions, configuration, permissions, and the data being used. I form the most likely hypothesis, test it in the cheapest way (for example, run with the colleague's config), and narrow down until the cause is clear. After the fix I verify on both machines and add a check or note so the same gap is caught earlier. If I cannot reproduce it, I add targeted logging and ask for the exact step that differs. [Practice question (curated).]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "swe-indexing",
+          "competency": "data_literacy",
+          "difficulty": "intermediate",
+          "question_text": "What is a database index, and when would you add one? When might one be a bad idea?",
+          "question_type": "technical",
+          "expected_key_points": ["Index speeds lookups like a book index", "Add for frequent filters/sorts on large tables", "Trade-off: slower writes and extra storage", "Validate with query plans or measurement"],
+          "common_misconceptions": ["Claiming indexes make everything faster", "No mention of write cost or measurement"],
+          "follow_up": "How would you check whether an index is actually helping?",
+          "evaluation_rubric": "Reward correct mechanism plus trade-offs and validation. Penalize one-sided answers.",
+          "model_answer": "A database index is an auxiliary structure that lets the engine find rows without scanning the whole table — like a book index. I add one when a query frequently filters or sorts a large table on specific columns and measurements show a slow scan. The trade-off is that indexes slow down writes and take storage, and low-selectivity columns often do not benefit. So I would confirm with the query plan before and after rather than adding indexes blindly. [Practice question (curated).]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "swe-testing",
+          "competency": "execution",
+          "difficulty": "intermediate",
+          "question_text": "How do you decide what to test in a new feature, and what kinds of tests would you write?",
+          "question_type": "technical",
+          "expected_key_points": ["Risk-based prioritization (critical paths first)", "Levels: unit for logic, integration for boundaries, end-to-end for key flows", "Edge cases and failure paths", "Balance value vs maintenance cost"],
+          "common_misconceptions": ["Chasing 100% coverage regardless of value", "Only happy-path tests", "Only end-to-end tests"],
+          "follow_up": "How do you test something hard to reproduce, like a race condition?",
+          "evaluation_rubric": "Reward risk-based thinking and test level trade-offs. Penalize coverage-chasing without reasoning.",
+          "model_answer": "I start with the risk map: what breaks badly if wrong, and what is most likely to change. Critical business logic gets unit tests including edge and failure cases. Boundaries where components meet — database, external services — get integration tests. One or two end-to-end tests cover the most important user flow. I also include negative cases: bad input, timeouts, empty states. I balance value against maintenance cost; a flaky, expensive suite that nobody trusts is worse than a focused one. [Practice question (curated).]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "swe-tradeoff",
+          "competency": "system_design",
+          "difficulty": "advanced",
+          "question_text": "Describe a technical trade-off you made or would make between speed of delivery and long-term quality. How did you decide?",
+          "question_type": "role_specific",
+          "expected_key_points": ["Specific trade-off with context and constraints", "Options considered and decision criteria", "Risk management (flags, follow-up tasks, documentation)", "Outcome or follow-through"],
+          "common_misconceptions": ["Claiming you never compromise quality", "A trade-off with no plan to address the debt"],
+          "follow_up": "How did you decide the risk was acceptable?",
+          "evaluation_rubric": "Reward explicit criteria, conscious risk-taking with mitigation, and follow-through. Penalize one-sided ideology.",
+          "model_answer": "For a time-sensitive release we needed to reuse an existing module instead of building a cleaner service boundary. I wrote down the trade-off: faster delivery now versus rework later, with the risk that changes to the old module could affect us. We shipped behind a feature flag, documented the debt in the backlog with an owner and a trigger for revisiting, and limited exposure to one client. Two months later we completed the refactor with no user disruption. The decision was sound because the risk was bounded and the follow-up was scheduled, not forgotten. [Example — replace with your own true experience.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        }
+      ]
+    },
+    {
+      "pack_id": "data-analytics",
+      "name": "Data & Analytics",
+      "description": "Role-specific practice questions for data analyst, analytics, and BI roles.",
+      "role_domains": ["data", "analytics", "business intelligence"],
+      "questions": [
+        {
+          "id": "data-metric",
+          "competency": "analytical_thinking",
+          "difficulty": "intermediate",
+          "question_text": "How would you measure whether a new feature is successful? How do you choose the right metric?",
+          "question_type": "role_specific",
+          "expected_key_points": ["Start from the goal the feature serves", "Primary metric plus guardrails (e.g., retention, errors)", "Baseline and comparison group or time window", "Segmentation and caveats"],
+          "common_misconceptions": ["Jumping straight to vanity metrics like clicks", "One metric with no guardrails", "Ignoring how the metric could be gamed"],
+          "follow_up": "What if the primary metric is up but a guardrail metric is down?",
+          "evaluation_rubric": "Reward goal-first metric selection, guardrails, and measurement design. Penalize single vanity metrics without reasoning.",
+          "model_answer": "I start from the goal: what user or business problem does the feature solve. Then I choose one primary metric that reflects that goal — for example, successful completion rate, not raw clicks — and add guardrails such as error rate, latency, or retention. I define the baseline before launch and compare with a holdout group if possible, or a comparable time window if not. I also check segments so an average does not hide a regression for a smaller group, and I note how the metric could be gamed. [Practice question (curated).]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "data-messy",
+          "competency": "data_literacy",
+          "difficulty": "easy",
+          "question_text": "You receive a dataset with missing values, duplicates, and inconsistent formats. What do you do before analyzing it?",
+          "question_type": "technical",
+          "expected_key_points": ["Profile the data first (counts, ranges, anomalies)", "Understand source and meaning of fields", "Documented rules for dedupe, missing values, and standardization", "Sanity checks after cleaning, keep raw data untouched"],
+          "common_misconceptions": ["Deleting rows with missing values without a rule", "Cleaning without understanding what the fields mean", "Overwriting the raw data"],
+          "follow_up": "How do you decide whether to drop or fill missing values?",
+          "evaluation_rubric": "Reward a disciplined profiling-understanding-cleaning-verification loop and preservation of raw data.",
+          "model_answer": "First I profile the dataset: row counts, ranges, categories, and where anomalies cluster, and I make sure I understand what each field means and where it came from. Then I define explicit rules — how duplicates are identified, how missing values are handled depending on how much is missing and why, and how formats are standardized. I clean a copy, never the raw data, and run sanity checks afterwards: totals against a known source, distributions, spot checks. I document the rules so results are reproducible. [Practice question (curated).]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "data-abtest",
+          "competency": "analytical_thinking",
+          "difficulty": "advanced",
+          "question_text": "An A/B test shows the new version winning, but a colleague is not convinced. What questions would you ask before trusting the result?",
+          "question_type": "role_specific",
+          "expected_key_points": ["Sample size, duration, and statistical power", "Randomization and segment balance", "Multiple comparisons / peeking", "External factors, novelty effect, metric definitions"],
+          "common_misconceptions": ["Trusting the p-value alone", "Ignoring novelty effects or seasonality", "Not checking the randomization"],
+          "follow_up": "What would you do if the result is borderline?",
+          "evaluation_rubric": "Reward skepticism with specific validity checks. Penalize blind trust in a single number.",
+          "model_answer": "I would check whether the test ran long enough for the planned sample size and one full business cycle, and whether randomization produced balanced segments. I would look for peeking — deciding early because the graph looked good — and for multiple metrics being tested until something was significant. Then I would check external factors like seasonality or a marketing push, and whether the effect persists after the novelty period. If the result is borderline I would report the uncertainty honestly and propose extending the test or measuring retention instead of declaring a winner. [Practice question (curated).]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        }
+      ]
+    },
+    {
+      "pack_id": "product-marketing",
+      "name": "Product & Marketing",
+      "description": "Role-specific practice questions for product, marketing, and growth roles.",
+      "role_domains": ["product", "marketing", "growth"],
+      "questions": [
+        {
+          "id": "pm-prioritize",
+          "competency": "execution",
+          "difficulty": "intermediate",
+          "question_text": "How would you decide which feature or initiative to work on next when everything feels important?",
+          "question_type": "role_specific",
+          "expected_key_points": ["Explicit criteria (impact, effort, strategy fit, evidence)", "Input from users/data/stakeholders", "Saying no transparently and revisiting decisions", "Small validation before big builds"],
+          "common_misconceptions": ["Whoever shouts loudest wins", "Prioritizing only by effort or only by revenue", "No framework at all"],
+          "follow_up": "How would you communicate to someone whose request was not chosen?",
+          "evaluation_rubric": "Reward transparent criteria, evidence use, and stakeholder communication. Penalize ad-hoc or purely political prioritization.",
+          "model_answer": "I use explicit criteria: expected impact on the goal, strength of evidence, effort, and strategy fit. I gather input from user feedback, data, and stakeholders, then score the candidates openly so the trade-offs are visible. When everything looks important I look for cheap validation — a prototype or a small test — before committing. And I communicate decisions clearly, including why some requests wait and when they will be revisited, so people feel the process is fair even when their item is not chosen. [Practice question (curated).]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "pm-launch",
+          "competency": "execution",
+          "difficulty": "intermediate",
+          "question_text": "Plan the launch of a new product or feature. What are the key steps and who needs to be involved?",
+          "question_type": "role_specific",
+          "expected_key_points": ["Goal and target audience defined first", "Cross-functional readiness (product, marketing, support, sales, legal if needed)", "Phased rollout and success metrics", "Contingency / rollback plan"],
+          "common_misconceptions": ["Treating launch as just a marketing announcement", "No success criteria", "No rollback or support plan"],
+          "follow_up": "What would make you delay the launch?",
+          "evaluation_rubric": "Reward goal clarity, cross-functional coordination, metrics, and risk planning. Penalize a pure checklist with no strategy.",
+          "model_answer": "First I define the goal and the target audience, and the single metric that counts as success. Then I map readiness across functions: product stability and analytics, marketing assets and messaging, support macros and sales enablement, plus legal or compliance checks if the feature touches data or claims. I prefer a phased rollout — internal, small cohort, then broader — with a rollback plan and clear go/no-go criteria. After launch I review the metric at fixed checkpoints and capture learnings. [Practice question (curated).]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "pm-campaign",
+          "competency": "analytical_thinking",
+          "difficulty": "advanced",
+          "question_text": "A marketing campaign you planned underperformed. How do you analyze what happened and what do you tell your manager?",
+          "question_type": "role_specific",
+          "expected_key_points": ["Break the funnel: reach, click, conversion, retention", "Compare against hypothesis and baseline honestly", "Identify one or two root causes with evidence", "Action plan and honest communication"],
+          "common_misconceptions": ["Blaming the market or the audience", "Cherry-picking the one metric that looks fine", "No corrective action"],
+          "follow_up": "What if the data cannot explain the gap?",
+          "evaluation_rubric": "Reward funnel-based diagnosis, honesty, and a concrete next step. Penalize blame-shifting and metric cherry-picking.",
+          "model_answer": "I would break the funnel into stages — reach, click-through, conversion, retention — and find where the drop-off differs from the hypothesis and from similar past campaigns. Then I compare segments and channels to locate the root cause with evidence, for example creative mismatch in one audience. I tell my manager the honest summary: what we expected, what happened, what the data says, and what I will do next — a revised creative test or a small experiment before spending more. If the data cannot explain the gap I say so and propose what to measure next. [Practice question (curated).]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        }
+      ]
+    },
+    {
+      "pack_id": "support-sales",
+      "name": "Customer Support & Sales",
+      "description": "Role-specific practice questions for customer-facing roles.",
+      "role_domains": ["customer support", "sales", "service"],
+      "questions": [
+        {
+          "id": "cs-angry",
+          "competency": "customer_focus",
+          "difficulty": "easy",
+          "question_text": "An angry customer says your product wasted their time. What do you do?",
+          "question_type": "situational",
+          "expected_key_points": ["Listen and acknowledge the frustration", "Clarify the actual problem", "Take ownership with a concrete next step and timeline", "Follow up to confirm resolution"],
+          "common_misconceptions": ["Arguing or being defensive", "Apologizing repeatedly without a solution", "Promising something unrealistic"],
+          "follow_up": "What if the problem is not your product's fault?",
+          "evaluation_rubric": "Reward empathy plus resolution: listen, clarify, act, follow up. Penalize defensiveness and empty apologies.",
+          "model_answer": "First I let them explain without interrupting and acknowledge the frustration — the time cost is real even before I know the cause. Then I clarify what happened so I solve the right problem, and take ownership of a concrete next step with a timeline: what I will do now, and when they will hear back. If the fix takes longer I give interim options. Afterwards I follow up to confirm it actually resolved their issue. If the cause turns out to be outside our product, I explain it calmly and still help them find the right path. [Practice scenario — adapt to your context.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "cs-objection",
+          "competency": "customer_focus",
+          "difficulty": "intermediate",
+          "question_text": "A potential customer says your product is too expensive compared to a competitor. How do you respond?",
+          "question_type": "role_specific",
+          "expected_key_points": ["Explore the concern instead of immediately discounting", "Reframe value against their stated needs", "Honest comparison including where the competitor is better", "Clear next step without pressure"],
+          "common_misconceptions": ["Instant discounting that erodes value", "Badmouthing the competitor", "Dismissing the price concern"],
+          "follow_up": "When is it right to walk away from a deal?",
+          "evaluation_rubric": "Reward consultative handling: understand the need behind the objection, connect value honestly, keep trust. Penalize pushiness and dishonesty.",
+          "model_answer": "I would first ask what they are comparing and what matters most to them, because 'too expensive' often means unclear value or a budget constraint. Then I connect our strengths to their stated needs honestly — including where the competitor is stronger, because trust matters more than one deal. If there is a genuine fit, I summarize the value in their terms and suggest a clear next step, like a trial or a smaller plan. I do not reflexively discount; if the budget truly does not fit, I say so and leave the door open. [Practice scenario — adapt to your context.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "cs-triage",
+          "competency": "time_management",
+          "difficulty": "intermediate",
+          "question_text": "You have ten customer requests arriving at once and limited time. How do you handle them?",
+          "question_type": "situational",
+          "expected_key_points": ["Triage by impact and urgency, not arrival order", "Quick acknowledgment of everyone waiting", "Escalation path for the truly critical", "Realistic expectations and follow-through"],
+          "common_misconceptions": ["Working strictly first-in-first-out", "Ignoring the queue while working on one hard case", "Promising everyone immediate resolution"],
+          "follow_up": "How do you communicate a delay to a waiting customer?",
+          "evaluation_rubric": "Reward explicit triage criteria, communication, and realistic commitments. Penalize silence and disorder.",
+          "model_answer": "I triage by impact and urgency: is anyone blocked completely, is there a deadline, is it a small fix or an investigation. I send quick acknowledgments so nobody is left wondering, handle fast high-impact fixes first, and escalate anything critical through the agreed path. For the rest I set realistic expectations — what will be done today and when each item will be updated. If something will be delayed I say so early and explain the reason. [Practice scenario — adapt to your context.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        }
+      ]
+    },
+    {
+      "pack_id": "finance-hr-ops",
+      "name": "Finance, HR & Operations",
+      "description": "Role-specific practice questions for finance, people, and operations roles.",
+      "role_domains": ["finance", "accounting", "human resources", "operations"],
+      "questions": [
+        {
+          "id": "fh-budget",
+          "competency": "analytical_thinking",
+          "difficulty": "intermediate",
+          "question_text": "A department's spending is significantly over budget mid-quarter. How would you investigate and communicate it?",
+          "question_type": "role_specific",
+          "expected_key_points": ["Break down variance by category and time", "Separate one-off causes from trends and timing effects", "Talk to the budget owner to understand context", "Clear summary with options and recommendations"],
+          "common_misconceptions": ["Only reporting the total number", "Blaming the department without analysis", "No forward-looking recommendation"],
+          "follow_up": "What if the overspend turns out to be justified by new business?",
+          "evaluation_rubric": "Reward structured variance analysis, stakeholder conversation, and actionable options. Penalize surface-level reporting.",
+          "model_answer": "First I break the variance down by category and by month to see where and when it started, and separate one-off items from ongoing trends and timing effects like invoicing shifts. Then I discuss it with the budget owner — there is often valid context such as new business — and verify the numbers against actuals. I communicate a clear summary: what the variance is, what drove it, what is already spent versus committed, and two or three options with my recommendation, such as reforecasting or reallocation. [Practice question (curated).]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "fh-compliance",
+          "competency": "ethics",
+          "difficulty": "advanced",
+          "question_text": "A colleague asks you to bend a process rule to help a client faster. There is no fraud involved. How do you handle it?",
+          "question_type": "situational",
+          "expected_key_points": ["Understand which rule and why it exists", "Assess risk proportionately", "Find a compliant path that still helps", "Document and, if needed, propose a process change"],
+          "common_misconceptions": ["Blanket refusal with no attempt to help", "Bending rules casually because the intent is good", "Hiding the exception from records"],
+          "follow_up": "What if breaking the rule would clearly save the client significant harm?",
+          "evaluation_rubric": "Reward principle plus pragmatism: understand the rule, find compliant alternatives, document exceptions. Penalize both rigidity and casual rule-breaking.",
+          "model_answer": "I would first clarify exactly which rule is in the way and why it exists — controls usually protect the client or the firm. Then I look for a compliant way to achieve the goal: an expedited but documented path, a partial solution now, or a one-time exception approved by the right owner. I keep a record of what was done. If the rule repeatedly blocks reasonable service, I propose a process improvement formally. What I would not do is quietly skip the step, because undocumented exceptions create bigger problems later. [Practice scenario — adapt to your context.]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        },
+        {
+          "id": "fh-onboarding",
+          "competency": "leadership",
+          "difficulty": "easy",
+          "question_text": "How would you design the first two weeks for a new hire joining your team?",
+          "question_type": "role_specific",
+          "expected_key_points": ["Clear goals for week one and two", "People and context: team, stakeholders, how work flows", "Early small win with support", "Check-ins and feedback loop"],
+          "common_misconceptions": ["Leaving the new hire to figure things out", "Pure paperwork and tool setup with no goals", "No feedback until the end of probation"],
+          "follow_up": "How do you know the onboarding worked?",
+          "evaluation_rubric": "Reward structure, human connection, an achievable early win, and feedback. Penalize unstructured sink-or-swim plans.",
+          "model_answer": "Week one is about context and people: access and tools done before day one, introductions to the team and key stakeholders, documentation to read, and a clear picture of how work flows. Week two adds a small, well-scoped first win with a buddy available for questions, plus a written list of goals so expectations are explicit. I would hold short check-ins at the end of each week to adjust. Success looks like the person knowing where to go for what and delivering one small thing confidently. [Practice question (curated).]",
+          "source": {"kind": "curated", "label": "Practice question (curated)", "url": "", "retrieved": ""}
+        }
+      ]
+    }
+  ]
+}

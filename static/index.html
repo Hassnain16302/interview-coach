@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Interview Coach</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/styles.css?v=2.0">
+<script>
+  // Apply the saved theme before first paint to avoid a flash.
+  try {
+    var t = localStorage.getItem("coachTheme");
+    if (t === "dark" || t === "energy") document.documentElement.dataset.theme = t;
+  } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">◍</span>
+    <div>
+      <strong>Local Interview Coach</strong>
+      <div class="tagline">Private · offline · runs on this computer</div>
+    </div>
+  </div>
+  <nav class="mainnav" aria-label="Main">
+    <button class="nav-btn" data-nav="home">Home</button>
+    <button class="nav-btn" data-nav="history">Sessions</button>
+    <button class="nav-btn" data-nav="settings">Settings</button>
+    <button class="nav-btn" data-nav="health">Health</button>
+    <button class="theme-btn" id="btnTheme" title="Switch theme (Light / Dark / Energy)"
+            aria-label="Switch color theme">☀️ <span id="themeLabel">Light</span></button>
+  </nav>
+</header>
+
+<div id="statusbar" class="statusbar" role="status" aria-live="polite">
+  <span class="chip" id="statusChip">Ready</span>
+  <span class="privacy-mini">Audio &amp; transcripts never leave this computer</span>
+</div>
+
+<main id="main">
+
+  <!-- ============ WIZARD ============ -->
+  <section id="view-wizard" class="view hidden" aria-labelledby="wizardTitle">
+    <h1 id="wizardTitle">Welcome — let's set up your practice profile</h1>
+    <p class="lede">This app asks about your target role instead of guessing. You can change everything later in Settings.
+      Nothing here is sent anywhere.</p>
+    <form id="wizardForm" class="card form">
+      <div class="grid2">
+        <label>Target job title * <input required name="job_title" placeholder="e.g. Data Analyst, Software Engineer, Accountant"></label>
+        <label>Industry / field <input name="industry" placeholder="e.g. Banking, Healthcare, E-commerce"></label>
+        <label>Experience level
+          <select name="seniority">
+            <option value="">Choose…</option>
+            <option>Student / intern</option>
+            <option>Entry level (0–2 years)</option>
+            <option>Mid level (2–5 years)</option>
+            <option>Senior (5+ years)</option>
+            <option>Lead / manager</option>
+          </select>
+        </label>
+        <label>Country / region <input name="country_region" placeholder="e.g. Pakistan, UK, Remote-global"></label>
+      </div>
+      <fieldset>
+        <legend>Which interview types do you want to practice?</legend>
+        <label class="check"><input type="checkbox" name="it" value="technical" checked> Technical</label>
+        <label class="check"><input type="checkbox" name="it" value="behavioral" checked> Behavioral</label>
+        <label class="check"><input type="checkbox" name="it" value="situational"> Situational</label>
+        <label class="check"><input type="checkbox" name="it" value="role_specific"> Role-specific</label>
+        <label class="check"><input type="checkbox" name="it" value="hr"> HR / introductory</label>
+      </fieldset>
+      <label>Anything else the coach should know? (optional)
+        <textarea name="notes" rows="2" placeholder="e.g. I want to focus on system design and STAR answers"></textarea>
+      </label>
+      <button class="primary" type="submit">Save profile &amp; continue</button>
+    </form>
+  </section>
+
+  <!-- ============ HOME ============ -->
+  <section id="view-home" class="view hidden" aria-labelledby="homeTitle">
+    <h1 id="homeTitle">Practice dashboard</h1>
+    <div class="card" id="profileCard">
+      <h2>Your target profile</h2>
+      <p id="profileSummary" class="muted">—</p>
+      <button class="ghost" data-nav="wizard">Edit profile</button>
+    </div>
+
+    <div class="mode-grid">
+      <div class="card mode-card">
+        <h2>Practice mode</h2>
+        <p>One question at a time. Feedback and a suitable model answer right after each submission. Hints allowed.</p>
+      </div>
+      <div class="card mode-card">
+        <h2>Mock interview</h2>
+        <p>Realistic flow: no hints, no scores or model answers until you submit each answer. Choose length &amp; mix.</p>
+      </div>
+      <div class="card mode-card">
+        <h2>Targeted practice</h2>
+        <p>Focuses on your weaker competencies from past sessions. Option to repeat previously missed questions.</p>
+      </div>
+      <div class="card mode-card">
+        <h2>Review &amp; reports</h2>
+        <p>Revisit past sessions, transcripts and evaluations. Export or delete your data any time.</p>
+      </div>
+    </div>
+
+    <form id="startForm" class="card form">
+      <h2>Start a session</h2>
+      <div class="grid2">
+        <label>Mode
+          <select name="mode">
+            <option value="practice">Practice</option>
+            <option value="mock">Mock interview</option>
+            <option value="targeted">Targeted practice</option>
+          </select>
+        </label>
+        <label>Difficulty
+          <select name="difficulty">
+            <option value="easy">Easy — concept clarity (grammar barely matters)</option>
+            <option value="intermediate" selected>Intermediate — structured answers</option>
+            <option value="advanced">Advanced — interview-ready depth &amp; phrasing</option>
+          </select>
+        </label>
+        <label>Number of questions <input type="number" name="question_count" min="1" max="30" value="5"></label>
+        <label>Role focus (optional)
+          <select name="role_domain">
+            <option value="">Automatic (from your profile)</option>
+            <option value="general">General</option>
+            <option value="software engineering">Software engineering</option>
+            <option value="data">Data &amp; analytics</option>
+            <option value="product">Product &amp; marketing</option>
+            <option value="customer support">Customer support &amp; sales</option>
+            <option value="finance">Finance, HR &amp; operations</option>
+          </select>
+        </label>
+      </div>
+      <details>
+        <summary>Question mix (optional)</summary>
+        <div class="grid3">
+          <label>Technical <input type="number" name="mix_technical" min="0" max="10" value="0"></label>
+          <label>Behavioral <input type="number" name="mix_behavioral" min="0" max="10" value="0"></label>
+          <label>Situational <input type="number" name="mix_situational" min="0" max="10" value="0"></label>
+          <label>Role-specific <input type="number" name="mix_role_specific" min="0" max="10" value="0"></label>
+          <label>Fundamentals <input type="number" name="mix_fundamentals" min="0" max="10" value="0"></label>
+          <label>HR <input type="number" name="mix_hr" min="0" max="10" value="0"></label>
+        </div>
+        <p class="muted small">Leave all at 0 for an automatic mix.</p>
+      </details>
+      <label class="check" id="repeatWrap"><input type="checkbox" name="repeat_missed_topics"> Repeat questions I skipped or scored low on (targeted mode)</label>
+      <button class="primary" type="submit">Start session</button>
+    </form>
+
+    <div class="card">
+      <h2>Privacy status</h2>
+      <ul id="privacyList" class="muted"></ul>
+    </div>
+  </section>
+
+  <!-- ============ SESSION ============ -->
+  <section id="view-session" class="view hidden" aria-labelledby="sessionTitle">
+    <div class="session-head">
+      <h1 id="sessionTitle">Interview session</h1>
+      <div class="session-actions">
+        <button class="ghost" id="btnPause">Pause</button>
+        <button class="ghost danger" id="btnEndSession">End &amp; report</button>
+      </div>
+    </div>
+    <p class="muted" id="sessionMeta"></p>
+    <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+    <p class="muted small" id="progressText"></p>
+
+    <div class="card question-card">
+      <div class="q-type-row">
+        <span class="chip" id="qTypeChip">question</span>
+        <span class="chip subtle" id="qCompChip"></span>
+      </div>
+      <h2 id="questionText" tabindex="-1">…</h2>
+      <div id="hintBox" class="hint hidden"></div>
+      <button class="ghost" id="btnHint">Show hint</button>
+    </div>
+
+    <!-- recorder -->
+    <div class="card" id="recorderCard">
+      <h2>Your answer</h2>
+      <div class="rec-row">
+        <button class="primary" id="btnRecord">● Start recording</button>
+        <button class="danger" id="btnStop" disabled>■ Stop</button>
+        <button class="ghost" id="btnPlay" disabled>▶ Play back</button>
+        <button class="ghost" id="btnRerecord" disabled>↺ Re-record</button>
+        <button class="primary" id="btnSubmitRecording" disabled>Submit answer</button>
+      </div>
+      <p class="rec-timer" id="recTimer" aria-live="polite">00:00</p>
+      <audio id="playback" class="hidden" controls></audio>
+      <p class="muted small" id="recStatus">Press “Start recording” and answer out loud. You can re-record as often as you like. Nothing advances until you submit or skip.</p>
+      <details class="type-fallback">
+        <summary>Prefer typing? (optional)</summary>
+        <textarea id="typedAnswer" rows="4" placeholder="Type your answer here instead of speaking…"></textarea>
+        <button class="primary" id="btnSubmitTyped">Submit typed answer</button>
+      </details>
+      <button class="ghost" id="btnSkip">Skip this question</button>
+    </div>
+
+    <!-- transcript review -->
+    <div class="card hidden" id="transcriptCard">
+      <h2>Review your transcript</h2>
+      <p class="muted small">Correct any transcription mistakes below. The original transcript is preserved for comparison. Evaluation happens when you press Submit.</p>
+      <label>Transcript (editable)
+        <textarea id="transcriptEdit" rows="5"></textarea>
+      </label>
+      <p class="muted small">Original as transcribed: <span id="originalTranscript" class="orig"></span></p>
+      <ul id="pronFlags" class="flags"></ul>
+      <div class="rec-row">
+        <button class="primary" id="btnEvaluate">Submit for evaluation</button>
+        <button class="ghost" id="btnBackToRecording">Re-record instead</button>
+      </div>
+    </div>
+
+    <!-- follow-up -->
+    <div class="card hidden" id="followUpCard">
+      <h2>Follow-up question from the interviewer</h2>
+      <p id="followUpText" class="q-follow"></p>
+      <div class="rec-row">
+        <button class="primary" id="btnFuRecord">● Record follow-up answer</button>
+        <button class="danger" id="btnFuStop" disabled>■ Stop</button>
+        <button class="ghost" id="btnFuSkip">Skip follow-up</button>
+      </div>
+      <details class="type-fallback">
+        <summary>Type the follow-up answer</summary>
+        <textarea id="fuTyped" rows="3"></textarea>
+        <button class="primary" id="btnFuTypedSubmit">Submit follow-up</button>
+      </details>
+      <p class="muted small" id="fuStatus"></p>
+    </div>
+
+    <!-- feedback -->
+    <div class="card hidden" id="feedbackCard" aria-live="polite">
+      <h2>Feedback</h2>
+      <div id="evalWaiting" class="hint hidden">
+        <strong>Evaluating locally with your LLM…</strong>
+        <p id="evalTimer" class="muted">Starting…</p>
+        <p class="muted small">The first evaluation of a session loads the language model and can take
+          <b>1–3 minutes</b> on a CPU — this is normal, please keep this tab open. Nothing is sent to the internet.</p>
+      </div>
+      <div id="evalError" class="hint hidden"></div>
+      <pre id="fbRaw" class="config hidden"></pre>
+      <div class="score-row">
+        <div class="big-score" id="fbScore">–</div>
+        <div>
+          <div class="muted" id="fbConfidence"></div>
+          <div class="muted small">Practice feedback only — not a hiring prediction.</div>
+        </div>
+      </div>
+      <div id="fbBreakdown" class="breakdown"></div>
+
+      <h3>What you did well</h3>
+      <ul id="fbStrengths" class="ev-list"></ul>
+
+      <h3>What was missing or incorrect</h3>
+      <ul id="fbGaps" class="ev-list"></ul>
+
+      <div id="fbCorrectionsWrap">
+        <h3>Corrections</h3>
+        <ul id="fbCorrections" class="ev-list"></ul>
+      </div>
+
+      <h3>A suitable answer</h3>
+      <p id="fbModelAnswer" class="model-answer"></p>
+      <p class="muted small" id="fbModelNote">This is one good answer — yours can differ and still be strong. For behavioral questions it is an example to personalize, not a script to copy as your experience.</p>
+
+      <h3>Actionable tips</h3>
+      <ul id="fbTips"></ul>
+
+      <h3>Language coaching <span class="muted small">(accent is never scored)</span></h3>
+      <ul id="fbLanguage" class="lang-list"></ul>
+
+      <h3>Delivery indicators <span class="muted small">(approximate)</span></h3>
+      <ul id="fbDelivery" class="muted"></ul>
+      <ul id="fbPron" class="flags"></ul>
+
+      <details id="fbInterpWrap">
+        <summary>How the grader interpreted your answer</summary>
+        <p id="fbInterpretation" class="muted"></p>
+      </details>
+
+      <div class="disagree-box">
+        <h3>Disagree with this evaluation?</h3>
+        <textarea id="disagreeText" rows="2" placeholder="Explain what the grader got wrong (e.g. 'I did mention X — paragraph 2')…"></textarea>
+        <div class="rec-row">
+          <button class="ghost" id="btnDisagree">Store correction</button>
+          <button class="ghost" id="btnReevaluate">Store &amp; re-evaluate</button>
+        </div>
+      </div>
+
+      <div class="rec-row next-row">
+        <button class="ghost" id="btnRetryEval" style="display:none">Retry evaluation</button>
+        <button class="primary" id="btnNext">Next question →</button>
+      </div>
+    </div>
+
+    <!-- key points after submission (practice aid) -->
+    <div class="card hidden" id="keyPointsCard">
+      <h2>What this question was looking for</h2>
+      <ul id="keyPointsList"></ul>
+      <p class="muted small" id="rubricText"></p>
+    </div>
+  </section>
+
+  <!-- ============ REPORT ============ -->
+  <section id="view-report" class="view hidden" aria-labelledby="reportTitle">
+    <h1 id="reportTitle">Session report</h1>
+    <div class="rec-row">
+      <button class="ghost" id="btnPrintReport">Print / save as PDF</button>
+      <button class="ghost" id="btnReportJson">Export JSON</button>
+      <button class="ghost" id="btnReportCsv">Export CSV</button>
+      <button class="ghost" data-nav="history">All sessions</button>
+    </div>
+    <div id="reportBody"></div>
+  </section>
+
+  <!-- ============ HISTORY ============ -->
+  <section id="view-history" class="view hidden" aria-labelledby="histTitle">
+    <h1 id="histTitle">Past sessions</h1>
+    <p class="muted">Everything below is stored locally on this computer. Open a session for its report, or delete it.</p>
+    <div class="rec-row">
+      <button class="ghost" id="btnExportJson">Export all (JSON)</button>
+      <button class="ghost" id="btnExportCsv">Export answers (CSV)</button>
+    </div>
+    <div id="historyList"></div>
+  </section>
+
+  <!-- ============ SETTINGS ============ -->
+  <section id="view-settings" class="view hidden" aria-labelledby="setTitle">
+    <h1 id="setTitle">Settings</h1>
+
+    <div class="card">
+      <h2>Scoring weights <span class="muted small">(editable, visible, applied by the app — not the model)</span></h2>
+      <p class="muted small">Language can never exceed 15% in any mode. A correct answer earns points even with imperfect English.</p>
+      <div id="weightsEditor"></div>
+      <button class="primary" id="btnSaveWeights">Save weights</button>
+      <p class="muted small">Behavioral/situational questions shift weight toward evidence automatically.
+        <label class="check"><input type="checkbox" id="behavioralBoost"> Enable this adaptation</label></p>
+    </div>
+
+    <div class="card">
+      <h2>Audio retention &amp; privacy</h2>
+      <label class="check"><input type="checkbox" id="retainAudio"> Keep raw audio recordings on disk (default: off — audio is deleted right after transcription)</label>
+      <p class="muted small" id="dataDirLine"></p>
+      <div class="rec-row">
+        <button class="ghost" id="btnExportJson2">Export all data (JSON)</button>
+        <button class="ghost danger" id="btnDeleteAll">Delete ALL local data</button>
+      </div>
+      <p class="muted small">Deleting removes sessions, answers, evaluations, audio, profile and settings. The built-in question bank stays.</p>
+    </div>
+
+    <div class="card">
+      <h2>Model configuration <span class="muted small">(edit .env and restart to change)</span></h2>
+      <pre id="configBlock" class="config"></pre>
+    </div>
+
+    <div class="card">
+      <h2>Question bank</h2>
+      <p class="muted" id="bankInfo"></p>
+      <details>
+        <summary>Add questions manually (paste question text)</summary>
+        <textarea id="importText" rows="5" placeholder="One question per line, each ending with ‘?’"></textarea>
+        <label>Source URL (optional, recorded with the import) <input id="importUrl" placeholder="https://…"></label>
+        <button class="primary" id="btnImport">Import as practice questions</button>
+        <p class="muted small">Imported questions are labelled “practice question (imported, unverified frequency)” unless the same question is confirmed from two or more sources. They are never claimed to be “frequently asked” without support.</p>
+      </details>
+      <details>
+        <summary>Optional web research (fetch one page you provide)</summary>
+        <p class="muted small">This is the only feature that touches the internet, and only when you press the button. It fetches the single URL you paste, extracts question-shaped lines for review, and records the source and date. Respects site terms: use it on pages you are allowed to read, one at a time.</p>
+        <label>Page URL <input id="researchUrl" placeholder="https://…"></label>
+        <button class="ghost" id="btnResearch">Fetch once &amp; extract questions</button>
+        <ul id="researchResults"></ul>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ HEALTH ============ -->
+  <section id="view-health" class="view hidden" aria-labelledby="healthTitle">
+    <h1 id="healthTitle">Model &amp; environment health</h1>
+    <p class="muted">Everything must be local: Ollama for evaluation, faster-whisper for transcription. Nothing is downloaded automatically.</p>
+    <div class="card">
+      <h2>Transcription self-test</h2>
+      <p class="muted small">Loads the local speech model and processes a generated test tone —
+        no microphone, no internet. Use this when recording fails at “Submit answer”: it names
+        the exact failing step. The first run can take ~30 seconds (model load).</p>
+      <button class="primary" id="btnSelfTest">Run transcription self-test</button>
+      <pre id="selfTestOut" class="config hidden"></pre>
+    </div>
+    <div id="healthList"></div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Local Interview Coach — runs entirely on your computer. Scores are practice feedback, never a hiring prediction. Speech recognition is not a pronunciation or accent grader.</p>
+</footer>
+
+<script src="/static/app.js?v=2.0"></script>
+</body>
+</html>

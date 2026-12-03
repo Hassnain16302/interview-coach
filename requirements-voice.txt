@@ -1,0 +1,11 @@
+# Voice transcription - LARGE download (~100 MB of CPU wheels, NO CUDA).
+# Installed separately so a flaky connection cannot block typed practice:
+# if this file fails to install, the app still works with typed answers
+# and re-run.bat finishes the install later.
+#
+# Known incompatibility (the app works around it internally): faster-whisper
+# 1.2.x calls av.open(..., metadata_errors=...), which PyAV 19 rejects with
+# "TypeError: open() got an unexpected keyword argument 'metadata_errors'".
+# The app decodes audio itself and passes the model a raw waveform, so no
+# version pinning is required.
+faster-whisper>=1.0.0
